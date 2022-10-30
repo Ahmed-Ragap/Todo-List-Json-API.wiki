@@ -13,8 +13,9 @@ this task is about Todo List App
 # 3. Sass
 # 4. bootstarp5
 # 5. javascript {
-       ---local storage---
-       ---fetch API---
-}
+ 
+#      ---local storage---
+#      ---fetch API---
+# }
 
 # 6. Some Animation
